@@ -1,0 +1,15 @@
+The extensions and their details are :
+  - Dark Reader : This extension is used to make webpages into dark mode by default. This turn the background of certain websites from white to black. Checking at its properties it has access to read my browsing history. This is fine as most tools do have this
+                  access but do not actually record or access this information. It should so be understood that most website now do provide a dark mode and that this extension is very resource heavy and can cause websites to take time when they load up. This extension
+                  will be unistalled to increase performace.
+-  Google Art and Culture : This extension makes it so that each new window opened shows a piece of artwork instead of a empty browser page. It can read list of recently visited websites and change icons on certain websites. But since this extension is from Google it
+                            can be somewhat considered safe. It is also not resource heavy so diasbling it wont provide any benefit.
+-  Jobright.ai : This extension will fill websites where the fields are requesting for common data. That being said this extension is very invasive as it stores personal information and autofills on websites. This resource however is not resource heavy and can be used 
+                 regulary. But checking its details it can be understood that it can block certain content on websites which might be risky. This extension will also be disabled.
+-  Wappalyzer : This extension helps in cybersecurity as it be used to find various details about a website like the CDN, hosting service, cms and other details that required to find vulnerbailities on a website. This is relatively safe but is very very resource heavy
+                this extension can be disabled and unistalled or kept just for when necessary. 
+-  Zotero Connector : This extension is used for citing purposes and bibliography use cases. This is used to connect with the zotero application and save information. This can block content as well as read browsing history. This extension however is not malicious in
+                      any regard. The extension is said to be safe it is also open source so that communities can review and upgrade code to ensure safe practices. The extension is also very ligthweight and wont impact browser performance that heavily.
+
+From these extenstion it can be understood that the use of some of them can lead to heavy utilization in CPU and RAM. One observation that can be noted is that these extenstions will be installed and used as the average person will not be able to understand,
+these users will not understand how these extensions can affect their systems. That being even with my knowledge I did'nt realise the impact certain extensions had on my browser. 
